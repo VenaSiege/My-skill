@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feasibility Report Analyst"
+  short_description: "Clarify needs and write feasibility reports"
+  default_prompt: "Use $feasibility-report-analyst to clarify the request fully and produce a concise feasibility report without writing code."
