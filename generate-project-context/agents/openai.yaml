@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Project Context"
+  short_description: "Analyze repos and write concise CONTEXT.md docs."
+  default_prompt: "Use $generate-project-context to analyze this repository and generate or refresh CONTEXT.md."
